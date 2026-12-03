@@ -1,99 +1,46 @@
+CineSense – Movie Review Sentiment Analyzer
 
-# Movie Review Sentiment Analyzer
+Project Overview:-
+CineSense is a Natural Language Processing (NLP) project designed to analyze movie reviews and classify their sentiments as positive or negative. The project uses text preprocessing, feature extraction, and machine learning techniques to understand textual data and identify opinions expressed in movie reviews.
 
-A beginner-friendly Natural Language Processing (NLP) and Machine Learning project that predicts whether a movie review expresses positive or negative sentiment.
+🎯 Project Objectives
 
-## Features
+Analyze textual movie reviews.
 
-- Movie review sentiment classification
-- Text preprocessing
-- TF-IDF text feature extraction
-- Logistic Regression classification
-- Prediction probability display
-- Interactive Streamlit web application
-- Self-created labeled dataset
+Understand positive and negative opinions.
 
-## Technologies Used
+Apply NLP techniques for text preprocessing.
 
-- Python
-- Pandas
-- NLTK
-- Scikit-learn
-- TF-IDF
-- Logistic Regression
-- Streamlit
-- Joblib
-- Matplotlib
+Convert text data into numerical features.
 
-## Project Structure
+Develop a sentiment classification model.
 
-movie-review-sentiment-analyzer/
-├── data/
-│   └── movie_reviews.csv
-├── model/
-│   └── sentiment_model.pkl
-├── app.py
-├── preprocess.py
-├── train_model.py
-├── predict.py
-├── create_dataset.py
-├── eda.py
-├── tfidf_demo.py
-├── requirements.txt
-└── README.md
+✨ Key Features
 
-## How to Run
+Text Preprocessing: Clean and prepare raw movie review text.
 
-1. Clone the repository.
+Tokenization: Break text into individual words or tokens.
 
-2. Install the required libraries:
+Stop Word Removal: Remove commonly occurring words that add limited analytical value.
 
-   python -m pip install -r requirements.txt
+Feature Extraction: Convert textual data into numerical representations using TF-IDF.
 
-3. Create the dataset:
+Sentiment Classification: Classify reviews into positive and negative categories.
 
-   python create_dataset.py
+Model Evaluation: Evaluate classification performance using appropriate metrics.
 
-4. Train the model:
+🛠️ Technologies Used
 
-   python train_model.py
+Programming Language: Python
 
-5. Start the Streamlit application:
+NLP: NLTK
 
-   python -m streamlit run app.py
+Data Processing: Pandas, NumPy
 
-6. Open the local URL displayed in the terminal.
+Feature Extraction: TF-IDF
 
-## How It Works
+Machine Learning: Scikit-learn
 
-1. Movie reviews are collected in a CSV dataset.
-2. Text preprocessing cleans the reviews.
-3. TF-IDF converts text into numerical features.
-4. Logistic Regression learns sentiment patterns.
-5. The trained model predicts sentiment for new reviews.
-6. Streamlit displays the prediction.
+Development Environment: Jupyter Notebook, VS Code
 
-## Dataset
-
-This project uses a manually created dataset containing 100 sample movie reviews:
-
-- 50 positive reviews
-- 50 negative reviews
-
-## Limitations
-
-The dataset is small and manually created for educational purposes. The model may not generalize well to real-world movie reviews, sarcasm, or complex language.
-
-## Learning Outcomes
-
-- Understanding basic NLP concepts
-- Text preprocessing
-- TF-IDF feature extraction
-- Machine Learning classification
-- Model evaluation
-- Model saving and loading
-- Building a Streamlit application
-
-## Author
-
-Your Name
+Version Control: Git, GitHub
